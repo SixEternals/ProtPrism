@@ -1,0 +1,19 @@
+# Deny by default. Data, logs, environments and experiment products stay local.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/tools/*.py
+!/tests/*.py
+!/InputAtlas/v8/base.py
+!/InputAtlas/v12/common.py
+!/InputAtlas/v13/*.py
+!/InputAtlas/v13/math/bounds_verify.py
+!/InputAtlas/v13/math/bounds_pairs.csv
+!/InputAtlas/v13/math/bounds_groups.csv
+**/.*/**
+**/__pycache__/
+**/venv/
+**/env/
+**/node_modules/
