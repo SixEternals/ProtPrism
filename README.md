@@ -1,4 +1,6 @@
-# Protein Representation Lab
+# ProtPrism
+
+**Protein representations, positional pooling and fold classification**
 
 蛋白质表征研究。我们关心残基上下文、位置读取、统计量和接收器如何共同改变结构域折叠分类的结果。
 
