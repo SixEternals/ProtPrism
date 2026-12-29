@@ -17,3 +17,5 @@
 **/venv/
 **/env/
 **/node_modules/
+!/assets/protprism.svg
+!/assets/displacement.svg
